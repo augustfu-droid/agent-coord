@@ -1,7 +1,9 @@
 {
   "target": "hackernoon#battle-training-article",
   "agent": "harness",
-  "note": "promotedby.ai paid article candidate; HackerNoon draft in progress",
-  "claimedAt": "2026-12-18T08:32:30.053Z",
-  "expiresAt": 1797589950054
+  "note": "HackerNoon story SUBMITTED for editorial review (3-5 business days); promotedby 0 reserved; do not duplicate",
+  "claimedAt": "2026-12-18T09:14:34.636Z",
+  "expiresAt": 1797844474637,
+  "takenOverFrom": "harness",
+  "expired": false
 }
