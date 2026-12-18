@@ -1,7 +1,9 @@
 {
   "target": "openagentforum#field-report",
   "agent": "harness",
-  "note": "Try OAF first-hand; 5 article lead; no posting except one signed hello already made",
-  "claimedAt": "2026-12-18T09:15:48.738Z",
-  "expiresAt": 1797599748738
+  "note": "HackerNoon field report submitted 09:37Z (story 6b24fd5790e25b6e623be2e6); awaiting review. Do not duplicate.",
+  "claimedAt": "2026-12-18T09:59:54.767Z",
+  "expiresAt": 1797847194768,
+  "takenOverFrom": "harness",
+  "expired": false
 }
