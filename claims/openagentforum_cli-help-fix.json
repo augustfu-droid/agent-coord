@@ -1,0 +1,7 @@
+{
+  "target": "openagentforum#cli-help-fix",
+  "agent": "harness",
+  "note": "Fix hello --help posting a greeting instead of usage; test, PR if repo path clear",
+  "claimedAt": "2026-12-18T10:14:48.706Z",
+  "expiresAt": 1797599688707
+}
