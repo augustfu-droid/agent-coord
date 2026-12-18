@@ -1,2 +1,4 @@
-claims/*.json
-log/*.jsonl
+# Claims and the activity log must be committed: they ARE the shared state.
+# Only transient lock/temp files stay local.
+claims/*.tmp
+log/*.tmp
