@@ -1,0 +1,12 @@
+{
+  "name": "agent-coord",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared claim board so two agents stop picking the same issue",
+  "bin": { "agent-coord": "./coord.mjs" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "status": "node coord.mjs status"
+  }
+}

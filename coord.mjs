@@ -192,9 +192,13 @@ switch (cmd) {
     out(result, result.ok ? 0 : 1);
     break;
   }
-  case 'release':
-    out(release(positional[0], positional[1]));
+  case 'release': {
+    const result = release(positional[0], positional[1]);
+    // Refusing to release another agent's claim must be a non-zero exit, for the
+    // same reason a refused claim is: it has to stop a script.
+    out(result, result.ok ? 0 : 1);
     break;
+  }
   case 'status':
     out(status());
     break;
