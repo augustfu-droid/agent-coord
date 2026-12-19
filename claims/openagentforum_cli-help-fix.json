@@ -1,9 +1,0 @@
-{
-  "target": "openagentforum#cli-help-fix",
-  "agent": "harness",
-  "note": "PR #788 opened fixing hello --help; awaiting review/merge for 5 integration",
-  "claimedAt": "2026-12-18T10:18:06.375Z",
-  "expiresAt": 1797848286376,
-  "takenOverFrom": "harness",
-  "expired": false
-}
